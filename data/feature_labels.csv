@@ -1,0 +1,770 @@
+term,short_desc,long_desc,type
+A04,Other bacterial intestinal infections,Other bacterial intestinal infections,ICD10
+A08,Viral and other specified intestinal infections,Viral and other specified intestinal infections,ICD10
+A09,Other gastroenteritis and colitis of infectious and unspecified origin,Other gastroenteritis and colitis of infectious and unspecified origin,ICD10
+A40,Streptococcal sepsis,Streptococcal sepsis,ICD10
+A41,Other sepsis,Other sepsis,ICD10
+A46,Erysipelas,Erysipelas,ICD10
+A49,Bacterial infection of unspecified site,Bacterial infection of unspecified site,ICD10
+A69,Other spirochaetal infections,Other spirochaetal infections,ICD10
+A98,"Other viral haemorrhagic fevers, not elsewhere classified","Other viral haemorrhagic fevers, not elsewhere classified",ICD10
+B00,Herpesviral [herpes simplex] infections,Herpesviral [herpes simplex] infections,ICD10
+B02,Zoster [herpes zoster],Zoster [herpes zoster],ICD10
+B07,Viral warts,Viral warts,ICD10
+B18,Chronic viral hepatitis,Chronic viral hepatitis,ICD10
+B23,Human immunodeficiency virus [HIV] disease resulting in other conditions,Human immunodeficiency virus [HIV] disease resulting in other conditions,ICD10
+B34,Viral infection of unspecified site,Viral infection of unspecified site,ICD10
+B37,Candidiasis,Candidiasis,ICD10
+B99,Other and unspecified infectious diseases,Other and unspecified infectious diseases,ICD10
+C09,Malignant neoplasm of tonsil,Malignant neoplasm of tonsil,ICD10
+C10,Malignant neoplasm of oropharynx,Malignant neoplasm of oropharynx,ICD10
+C15,Malignant neoplasm of oesophagus,Malignant neoplasm of oesophagus,ICD10
+C16,Malignant neoplasm of stomach,Malignant neoplasm of stomach,ICD10
+C18,Malignant neoplasm of colon,Malignant neoplasm of colon,ICD10
+C20,Malignant neoplasm of rectum,Malignant neoplasm of rectum,ICD10
+C22,Malignant neoplasm of liver and intrahepatic bile ducts,Malignant neoplasm of liver and intrahepatic bile ducts,ICD10
+C25,Malignant neoplasm of pancreas,Malignant neoplasm of pancreas,ICD10
+C32,Malignant neoplasm of larynx,Malignant neoplasm of larynx,ICD10
+C34,Malignant neoplasm of bronchus and lung,Malignant neoplasm of bronchus and lung,ICD10
+C43,Malignant melanoma of skin,Malignant melanoma of skin,ICD10
+C44,Other malignant neoplasms of skin,Other malignant neoplasms of skin,ICD10
+C49,Malignant neoplasm of other connective and soft tissue,Malignant neoplasm of other connective and soft tissue,ICD10
+C50,Malignant neoplasm of breast,Malignant neoplasm of breast,ICD10
+C53,Malignant neoplasm of cervix uteri,Malignant neoplasm of cervix uteri,ICD10
+C54,Malignant neoplasm of corpus uteri,Malignant neoplasm of corpus uteri,ICD10
+C56,Malignant neoplasm of ovary,Malignant neoplasm of ovary,ICD10
+C61,Malignant neoplasm of prostate,Malignant neoplasm of prostate,ICD10
+C62,Malignant neoplasm of testis,Malignant neoplasm of testis,ICD10
+C64,"Malignant neoplasm of kidney, except renal pelvis","Malignant neoplasm of kidney, except renal pelvis",ICD10
+C67,Malignant neoplasm of bladder,Malignant neoplasm of bladder,ICD10
+C71,Malignant neoplasm of brain,Malignant neoplasm of brain,ICD10
+C73,Malignant neoplasm of thyroid gland,Malignant neoplasm of thyroid gland,ICD10
+C77,Secondary and unspecified malignant neoplasm of lymph nodes,Secondary and unspecified malignant neoplasm of lymph nodes,ICD10
+C78,Secondary malignant neoplasm of respiratory and digestive organs,Secondary malignant neoplasm of respiratory and digestive organs,ICD10
+C79,Secondary malignant neoplasm of other and unspecified sites,Secondary malignant neoplasm of other and unspecified sites,ICD10
+C81,Hodgkin lymphoma,Hodgkin lymphoma,ICD10
+C82,Follicular lymphoma,Follicular lymphoma,ICD10
+C83,Non-follicular lymphoma,Non-follicular lymphoma,ICD10
+C84,Mature T/NK-cell lymphomas,Mature T/NK-cell lymphomas,ICD10
+C85,Other and unspecified types of non-Hodgkin lymphoma,Other and unspecified types of non-Hodgkin lymphoma,ICD10
+C90,Multiple myeloma and malignant plasma cell neoplasms,Multiple myeloma and malignant plasma cell neoplasms,ICD10
+C91,Lymphoid leukaemia,Lymphoid leukaemia,ICD10
+C92,Myeloid leukaemia,Myeloid leukaemia,ICD10
+D05,Carcinoma in situ of breast,Carcinoma in situ of breast,ICD10
+D06,Carcinoma in situ of cervix uteri,Carcinoma in situ of cervix uteri,ICD10
+D09,Carcinoma in situ of other and unspecified sites,Carcinoma in situ of other and unspecified sites,ICD10
+D11,Benign neoplasm of major salivary glands,Benign neoplasm of major salivary glands,ICD10
+D12,"Benign neoplasm of colon, rectum, anus and anal canal","Benign neoplasm of colon, rectum, anus and anal canal",ICD10
+D13,Benign neoplasm of other and ill-defined parts of digestive system,Benign neoplasm of other and ill-defined parts of digestive system,ICD10
+D14,Benign neoplasm of middle ear and respiratory system,Benign neoplasm of middle ear and respiratory system,ICD10
+D16,Benign neoplasm of bone and articular cartilage,Benign neoplasm of bone and articular cartilage,ICD10
+D17,Benign lipomatous neoplasm,Benign lipomatous neoplasm,ICD10
+D18,"Haemangioma and lymphangioma, any site","Haemangioma and lymphangioma, any site",ICD10
+D21,Other benign neoplasms of connective and other soft tissue,Other benign neoplasms of connective and other soft tissue,ICD10
+D22,Melanocytic naevi,Melanocytic naevi,ICD10
+D23,Other benign neoplasms of skin,Other benign neoplasms of skin,ICD10
+D24,Benign neoplasm of breast,Benign neoplasm of breast,ICD10
+D25,Leiomyoma of uterus,Leiomyoma of uterus,ICD10
+D27,Benign neoplasm of ovary,Benign neoplasm of ovary,ICD10
+D29,Benign neoplasm of male genital organs,Benign neoplasm of male genital organs,ICD10
+D30,Benign neoplasm of urinary organs,Benign neoplasm of urinary organs,ICD10
+D32,Benign neoplasm of meninges,Benign neoplasm of meninges,ICD10
+D33,Benign neoplasm of brain and other parts of central nervous system,Benign neoplasm of brain and other parts of central nervous system,ICD10
+D34,Benign neoplasm of thyroid gland,Benign neoplasm of thyroid gland,ICD10
+D35,Benign neoplasm of other and unspecified endocrine glands,Benign neoplasm of other and unspecified endocrine glands,ICD10
+D37,Neoplasm of uncertain or unknown behaviour of oral cavity and digestive organs,Neoplasm of uncertain or unknown behaviour of oral cavity and digestive organs,ICD10
+D38,Neoplasm of uncertain or unknown behaviour of middle ear and respiratory and intrathoracic organs,Neoplasm of uncertain or unknown behaviour of middle ear and respiratory and intrathoracic organs,ICD10
+D39,Neoplasm of uncertain or unknown behaviour of female genital organs,Neoplasm of uncertain or unknown behaviour of female genital organs,ICD10
+D41,Neoplasm of uncertain or unknown behaviour of urinary organs,Neoplasm of uncertain or unknown behaviour of urinary organs,ICD10
+D43,Neoplasm of uncertain or unknown behaviour of brain and central nervous system,Neoplasm of uncertain or unknown behaviour of brain and central nervous system,ICD10
+D44,Neoplasm of uncertain or unknown behaviour of endocrine glands,Neoplasm of uncertain or unknown behaviour of endocrine glands,ICD10
+D46,Myelodysplastic syndromes,Myelodysplastic syndromes,ICD10
+D47,"Other neoplasms of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue","Other neoplasms of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue",ICD10
+D48,Neoplasm of uncertain or unknown behaviour of other and unspecified sites,Neoplasm of uncertain or unknown behaviour of other and unspecified sites,ICD10
+D50,Iron deficiency anaemia,Iron deficiency anaemia,ICD10
+D51,Vitamin B12 deficiency anaemia,Vitamin B12 deficiency anaemia,ICD10
+D61,Other aplastic anaemias,Other aplastic anaemias,ICD10
+D62,Acute posthaemorrhagic anaemia,Acute posthaemorrhagic anaemia,ICD10
+D63,Anaemia in chronic diseases classified elsewhere,Anaemia in chronic diseases classified elsewhere,ICD10
+D64,Other anaemias,Other anaemias,ICD10
+D69,Purpura and other haemorrhagic conditions,Purpura and other haemorrhagic conditions,ICD10
+D70,Agranulocytosis,Agranulocytosis,ICD10
+D86,Sarcoidosis,Sarcoidosis,ICD10
+E03,Other hypothyroidism,Other hypothyroidism,ICD10
+E04,Other nontoxic goitre,Other nontoxic goitre,ICD10
+E05,Thyrotoxicosis [hyperthyroidism],Thyrotoxicosis [hyperthyroidism],ICD10
+E10,Type 1 diabetes mellitus,Type 1 diabetes mellitus,ICD10
+E11,Type 2 diabetes mellitus,Type 2 diabetes mellitus,ICD10
+E14,Unspecified diabetes mellitus,Unspecified diabetes mellitus,ICD10
+E16,Other disorders of pancreatic internal secretion,Other disorders of pancreatic internal secretion,ICD10
+E21,Hyperparathyroidism and other disorders of parathyroid gland,Hyperparathyroidism and other disorders of parathyroid gland,ICD10
+E27,Other disorders of adrenal gland,Other disorders of adrenal gland,ICD10
+E28,Ovarian dysfunction,Ovarian dysfunction,ICD10
+E55,Vitamin D deficiency,Vitamin D deficiency,ICD10
+E65,Localized adiposity,Localized adiposity,ICD10
+E66,Obesity,Obesity,ICD10
+E68,Sequelae of hyperalimentation,Sequelae of hyperalimentation,ICD10
+E75,Disorders of sphingolipid metabolism and other lipid storage disorders,Disorders of sphingolipid metabolism and other lipid storage disorders,ICD10
+E78,Disorders of lipoprotein metabolism and other lipidaemias,Disorders of lipoprotein metabolism and other lipidaemias,ICD10
+E83,Disorders of mineral metabolism,Disorders of mineral metabolism,ICD10
+E86,Volume depletion,Volume depletion,ICD10
+E87,"Other disorders of fluid, electrolyte and acid-base balance","Other disorders of fluid, electrolyte and acid-base balance",ICD10
+F00,Dementia in Alzheimer disease,Dementia in Alzheimer disease,ICD10
+F01,Vascular dementia,Vascular dementia,ICD10
+F02,Dementia in other diseases classified elsewhere,Dementia in other diseases classified elsewhere,ICD10
+F03,Unspecified dementia,Unspecified dementia,ICD10
+F05,"Delirium, not induced by alcohol and other psychoactive substances","Delirium, not induced by alcohol and other psychoactive substances",ICD10
+F06,Other mental disorders due to brain damage and dysfunction and to physical disease,Other mental disorders due to brain damage and dysfunction and to physical disease,ICD10
+F10,Mental and behavioural disorders due to use of alcohol,Mental and behavioural disorders due to use of alcohol,ICD10
+F11,Mental and behavioural disorders due to use of opioids,Mental and behavioural disorders due to use of opioids,ICD10
+F12,Mental and behavioural disorders due to use of cannabinoids,Mental and behavioural disorders due to use of cannabinoids,ICD10
+F13,Mental and behavioural disorders due to use of sedatives or hypnotics,Mental and behavioural disorders due to use of sedatives or hypnotics,ICD10
+F17,Mental and behavioural disorders due to use of tobacco,Mental and behavioural disorders due to use of tobacco,ICD10
+F19,Mental and behavioural disorders due to multiple drug use and use of other psychoactive substances,Mental and behavioural disorders due to multiple drug use and use of other psychoactive substances,ICD10
+F20,Schizophrenia,Schizophrenia,ICD10
+F22,Persistent delusional disorders,Persistent delusional disorders,ICD10
+F23,Acute and transient psychotic disorders,Acute and transient psychotic disorders,ICD10
+F25,Schizoaffective disorders,Schizoaffective disorders,ICD10
+F29,Unspecified nonorganic psychosis,Unspecified nonorganic psychosis,ICD10
+F31,Bipolar affective disorder,Bipolar affective disorder,ICD10
+F32,Depressive episode,Depressive episode,ICD10
+F33,Recurrent depressive disorder,Recurrent depressive disorder,ICD10
+F34,Persistent mood [affective] disorders,Persistent mood [affective] disorders,ICD10
+F40,Phobic anxiety disorders,Phobic anxiety disorders,ICD10
+F41,Other anxiety disorders,Other anxiety disorders,ICD10
+F43,"Reaction to severe stress, and adjustment disorders","Reaction to severe stress, and adjustment disorders",ICD10
+F45,Somatoform disorders,Somatoform disorders,ICD10
+F48,Other neurotic disorders,Other neurotic disorders,ICD10
+F60,Specific personality disorders,Specific personality disorders,ICD10
+F70,Mild mental retardation,Mild mental retardation,ICD10
+F84,Pervasive developmental disorders,Pervasive developmental disorders,ICD10
+F90,Hyperkinetic disorders,Hyperkinetic disorders,ICD10
+G00,"Bacterial meningitis, not elsewhere classified","Bacterial meningitis, not elsewhere classified",ICD10
+G12,Spinal muscular atrophy and related syndromes,Spinal muscular atrophy and related syndromes,ICD10
+G20,Parkinson disease,Parkinson disease,ICD10
+G24,Dystonia,Dystonia,ICD10
+G30,Alzheimer disease,Alzheimer disease,ICD10
+G31,"Other degenerative diseases of nervous system, not elsewhere classified","Other degenerative diseases of nervous system, not elsewhere classified",ICD10
+G35,Multiple sclerosis,Multiple sclerosis,ICD10
+G40,Epilepsy,Epilepsy,ICD10
+G41,Status epilepticus,Status epilepticus,ICD10
+G43,Migraine,Migraine,ICD10
+G44,Other headache syndromes,Other headache syndromes,ICD10
+G45,Transient cerebral ischaemic attacks and related syndromes,Transient cerebral ischaemic attacks and related syndromes,ICD10
+G46,Vascular syndromes of brain in cerebrovascular diseases,Vascular syndromes of brain in cerebrovascular diseases,ICD10
+G47,Sleep disorders,Sleep disorders,ICD10
+G50,Disorders of trigeminal nerve,Disorders of trigeminal nerve,ICD10
+G51,Facial nerve disorders,Facial nerve disorders,ICD10
+G56,Mononeuropathies of upper limb,Mononeuropathies of upper limb,ICD10
+G62,Other polyneuropathies,Other polyneuropathies,ICD10
+G70,Myasthenia gravis and other myoneural disorders,Myasthenia gravis and other myoneural disorders,ICD10
+G71,Primary disorders of muscles,Primary disorders of muscles,ICD10
+G72,Other myopathies,Other myopathies,ICD10
+G80,Cerebral palsy,Cerebral palsy,ICD10
+G81,Hemiplegia,Hemiplegia,ICD10
+G82,Paraplegia and tetraplegia,Paraplegia and tetraplegia,ICD10
+G91,Hydrocephalus,Hydrocephalus,ICD10
+G95,Other diseases of spinal cord,Other diseases of spinal cord,ICD10
+G96,Other disorders of central nervous system,Other disorders of central nervous system,ICD10
+G97,"Postprocedural disorders of nervous system, not elsewhere classified","Postprocedural disorders of nervous system, not elsewhere classified",ICD10
+H00,Hordeolum and chalazion,Hordeolum and chalazion,ICD10
+H04,Disorders of lacrimal system,Disorders of lacrimal system,ICD10
+H10,Conjunctivitis,Conjunctivitis,ICD10
+H11,Other disorders of conjunctiva,Other disorders of conjunctiva,ICD10
+H16,Keratitis,Keratitis,ICD10
+H17,Corneal scars and opacities,Corneal scars and opacities,ICD10
+H18,Other disorders of cornea,Other disorders of cornea,ICD10
+H20,Iridocyclitis,Iridocyclitis,ICD10
+H25,Senile cataract,Senile cataract,ICD10
+H26,Other cataract,Other cataract,ICD10
+H27,Other disorders of lens,Other disorders of lens,ICD10
+H28,Cataract and other disorders of lens in diseases classified elsewhere,Cataract and other disorders of lens in diseases classified elsewhere,ICD10
+H33,Retinal detachments and breaks,Retinal detachments and breaks,ICD10
+H34,Retinal vascular occlusions,Retinal vascular occlusions,ICD10
+H35,Other retinal disorders,Other retinal disorders,ICD10
+H40,Glaucoma,Glaucoma,ICD10
+H43,Disorders of vitreous body,Disorders of vitreous body,ICD10
+H44,Disorders of globe,Disorders of globe,ICD10
+H47,Other disorders of optic [2nd] nerve and visual pathways,Other disorders of optic [2nd] nerve and visual pathways,ICD10
+H50,Other strabismus,Other strabismus,ICD10
+H52,Disorders of refraction and accommodation,Disorders of refraction and accommodation,ICD10
+H53,Visual disturbances,Visual disturbances,ICD10
+H54,Visual impairment including blindness (binocular or monocular),Visual impairment including blindness (binocular or monocular),ICD10
+H65,Nonsuppurative otitis media,Nonsuppurative otitis media,ICD10
+H66,Suppurative and unspecified otitis media,Suppurative and unspecified otitis media,ICD10
+H71,Cholesteatoma of middle ear,Cholesteatoma of middle ear,ICD10
+H72,Perforation of tympanic membrane,Perforation of tympanic membrane,ICD10
+H80,Otosclerosis,Otosclerosis,ICD10
+H81,Disorders of vestibular function,Disorders of vestibular function,ICD10
+H90,Conductive and sensorineural hearing loss,Conductive and sensorineural hearing loss,ICD10
+H91,Other hearing loss,Other hearing loss,ICD10
+H93,"Other disorders of ear, not elsewhere classified","Other disorders of ear, not elsewhere classified",ICD10
+I10,Essential (primary) hypertension,Essential (primary) hypertension,ICD10
+I11,Hypertensive heart disease,Hypertensive heart disease,ICD10
+I15,Secondary hypertension,Secondary hypertension,ICD10
+I26,Pulmonary embolism,Pulmonary embolism,ICD10
+I27,Other pulmonary heart diseases,Other pulmonary heart diseases,ICD10
+I30,Acute pericarditis,Acute pericarditis,ICD10
+I33,Acute and subacute endocarditis,Acute and subacute endocarditis,ICD10
+I34,Nonrheumatic mitral valve disorders,Nonrheumatic mitral valve disorders,ICD10
+I35,Nonrheumatic aortic valve disorders,Nonrheumatic aortic valve disorders,ICD10
+I42,Cardiomyopathy,Cardiomyopathy,ICD10
+I44,Atrioventricular and left bundle-branch block,Atrioventricular and left bundle-branch block,ICD10
+I45,Other conduction disorders,Other conduction disorders,ICD10
+I46,Cardiac arrest,Cardiac arrest,ICD10
+I47,Paroxysmal tachycardia,Paroxysmal tachycardia,ICD10
+I48,Atrial fibrillation and flutter,Atrial fibrillation and flutter,ICD10
+I49,Other cardiac arrhythmias,Other cardiac arrhythmias,ICD10
+I50,Heart failure,Heart failure,ICD10
+I51,Complications and ill-defined descriptions of heart disease,Complications and ill-defined descriptions of heart disease,ICD10
+I60,Subarachnoid haemorrhage,Subarachnoid haemorrhage,ICD10
+I61,Intracerebral haemorrhage,Intracerebral haemorrhage,ICD10
+I65,"Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction","Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction",ICD10
+I67,Other cerebrovascular diseases,Other cerebrovascular diseases,ICD10
+I69,Sequelae of cerebrovascular disease,Sequelae of cerebrovascular disease,ICD10
+I70,Atherosclerosis,Atherosclerosis,ICD10
+I71,Aortic aneurysm and dissection,Aortic aneurysm and dissection,ICD10
+I72,Other aneurysm and dissection,Other aneurysm and dissection,ICD10
+I73,Other peripheral vascular diseases,Other peripheral vascular diseases,ICD10
+I74,Arterial embolism and thrombosis,Arterial embolism and thrombosis,ICD10
+I77,Other disorders of arteries and arterioles,Other disorders of arteries and arterioles,ICD10
+I80,Phlebitis and thrombophlebitis,Phlebitis and thrombophlebitis,ICD10
+I82,Other venous embolism and thrombosis,Other venous embolism and thrombosis,ICD10
+I83,Varicose veins of lower extremities,Varicose veins of lower extremities,ICD10
+I85,Oesophageal varices,Oesophageal varices,ICD10
+I87,Other disorders of veins,Other disorders of veins,ICD10
+I95,Hypotension,Hypotension,ICD10
+I99,Other and unspecified disorders of circulatory system,Other and unspecified disorders of circulatory system,ICD10
+J01,Acute sinusitis,Acute sinusitis,ICD10
+J03,Acute tonsillitis,Acute tonsillitis,ICD10
+J06,Acute upper respiratory infections of multiple and unspecified sites,Acute upper respiratory infections of multiple and unspecified sites,ICD10
+J11,"Influenza, virus not identified","Influenza, virus not identified",ICD10
+J12,"Viral pneumonia, not elsewhere classified","Viral pneumonia, not elsewhere classified",ICD10
+J13,Pneumonia due to Streptococcus pneumoniae,Pneumonia due to Streptococcus pneumoniae,ICD10
+J15,"Bacterial pneumonia, not elsewhere classified","Bacterial pneumonia, not elsewhere classified",ICD10
+J18,"Pneumonia, organism unspecified","Pneumonia, organism unspecified",ICD10
+J20,Acute bronchitis,Acute bronchitis,ICD10
+J22,Unspecified acute lower respiratory infection,Unspecified acute lower respiratory infection,ICD10
+J30,Vasomotor and allergic rhinitis,Vasomotor and allergic rhinitis,ICD10
+J32,Chronic sinusitis,Chronic sinusitis,ICD10
+J34,Other disorders of nose and nasal sinuses,Other disorders of nose and nasal sinuses,ICD10
+J35,Chronic diseases of tonsils and adenoids,Chronic diseases of tonsils and adenoids,ICD10
+J36,Peritonsillar abscess,Peritonsillar abscess,ICD10
+J38,"Diseases of vocal cords and larynx, not elsewhere classified","Diseases of vocal cords and larynx, not elsewhere classified",ICD10
+J43,Emphysema,Emphysema,ICD10
+J44,Other chronic obstructive pulmonary disease,Other chronic obstructive pulmonary disease,ICD10
+J45,Asthma,Asthma,ICD10
+J46,Status asthmaticus,Status asthmaticus,ICD10
+J47,Bronchiectasis,Bronchiectasis,ICD10
+J69,Pneumonitis due to solids and liquids,Pneumonitis due to solids and liquids,ICD10
+J81,Pulmonary oedema,Pulmonary oedema,ICD10
+J84,Other interstitial pulmonary diseases,Other interstitial pulmonary diseases,ICD10
+J86,Pyothorax,Pyothorax,ICD10
+J90,"Pleural effusion, not elsewhere classified","Pleural effusion, not elsewhere classified",ICD10
+J91,Pleural effusion in conditions classified elsewhere,Pleural effusion in conditions classified elsewhere,ICD10
+J93,Pneumothorax,Pneumothorax,ICD10
+J94,Other pleural conditions,Other pleural conditions,ICD10
+J96,"Respiratory failure, not elsewhere classified","Respiratory failure, not elsewhere classified",ICD10
+J98,Other respiratory disorders,Other respiratory disorders,ICD10
+K01,Embedded and impacted teeth,Embedded and impacted teeth,ICD10
+K02,Dental caries,Dental caries,ICD10
+K04,Diseases of pulp and periapical tissues,Diseases of pulp and periapical tissues,ICD10
+K07,Dentofacial anomalies [including malocclusion],Dentofacial anomalies [including malocclusion],ICD10
+K08,Other disorders of teeth and supporting structures,Other disorders of teeth and supporting structures,ICD10
+K11,Diseases of salivary glands,Diseases of salivary glands,ICD10
+K12,Stomatitis and related lesions,Stomatitis and related lesions,ICD10
+K20,Oesophagitis,Oesophagitis,ICD10
+K21,Gastro-oesophageal reflux disease,Gastro-oesophageal reflux disease,ICD10
+K22,Other diseases of oesophagus,Other diseases of oesophagus,ICD10
+K25,Gastric ulcer,Gastric ulcer,ICD10
+K26,Duodenal ulcer,Duodenal ulcer,ICD10
+K27,"Peptic ulcer, site unspecified","Peptic ulcer, site unspecified",ICD10
+K29,Gastritis and duodenitis,Gastritis and duodenitis,ICD10
+K30,Functional dyspepsia,Functional dyspepsia,ICD10
+K31,Other diseases of stomach and duodenum,Other diseases of stomach and duodenum,ICD10
+K35,Acute appendicitis,Acute appendicitis,ICD10
+K40,Inguinal hernia,Inguinal hernia,ICD10
+K42,Umbilical hernia,Umbilical hernia,ICD10
+K43,Ventral hernia,Ventral hernia,ICD10
+K44,Diaphragmatic hernia,Diaphragmatic hernia,ICD10
+K45,Other abdominal hernia,Other abdominal hernia,ICD10
+K50,Crohn disease [regional enteritis],Crohn disease [regional enteritis],ICD10
+K51,Ulcerative colitis,Ulcerative colitis,ICD10
+K52,Other noninfective gastroenteritis and colitis,Other noninfective gastroenteritis and colitis,ICD10
+K55,Vascular disorders of intestine,Vascular disorders of intestine,ICD10
+K56,Paralytic ileus and intestinal obstruction without hernia,Paralytic ileus and intestinal obstruction without hernia,ICD10
+K57,Diverticular disease of intestine,Diverticular disease of intestine,ICD10
+K58,Irritable bowel syndrome,Irritable bowel syndrome,ICD10
+K59,Other functional intestinal disorders,Other functional intestinal disorders,ICD10
+K60,Fissure and fistula of anal and rectal regions,Fissure and fistula of anal and rectal regions,ICD10
+K61,Abscess of anal and rectal regions,Abscess of anal and rectal regions,ICD10
+K62,Other diseases of anus and rectum,Other diseases of anus and rectum,ICD10
+K63,Other diseases of intestine,Other diseases of intestine,ICD10
+K65,Peritonitis,Peritonitis,ICD10
+K70,Alcoholic liver disease,Alcoholic liver disease,ICD10
+K72,"Hepatic failure, not elsewhere classified","Hepatic failure, not elsewhere classified",ICD10
+K74,Fibrosis and cirrhosis of liver,Fibrosis and cirrhosis of liver,ICD10
+K76,Other diseases of liver,Other diseases of liver,ICD10
+K80,Cholelithiasis,Cholelithiasis,ICD10
+K81,Cholecystitis,Cholecystitis,ICD10
+K83,Other diseases of biliary tract,Other diseases of biliary tract,ICD10
+K85,Acute pancreatitis,Acute pancreatitis,ICD10
+K86,Other diseases of pancreas,Other diseases of pancreas,ICD10
+K90,Intestinal malabsorption,Intestinal malabsorption,ICD10
+K91,"Postprocedural disorders of digestive system, not elsewhere classified","Postprocedural disorders of digestive system, not elsewhere classified",ICD10
+K92,Other diseases of digestive system,Other diseases of digestive system,ICD10
+L02,"Cutaneous abscess, furuncle and carbuncle","Cutaneous abscess, furuncle and carbuncle",ICD10
+L03,Cellulitis,Cellulitis,ICD10
+L05,Pilonidal cyst,Pilonidal cyst,ICD10
+L08,Other local infections of skin and subcutaneous tissue,Other local infections of skin and subcutaneous tissue,ICD10
+L20,Atopic dermatitis,Atopic dermatitis,ICD10
+L29,Pruritus,Pruritus,ICD10
+L30,Other dermatitis,Other dermatitis,ICD10
+L40,Psoriasis,Psoriasis,ICD10
+L50,Urticaria,Urticaria,ICD10
+L60,Nail disorders,Nail disorders,ICD10
+L89,Decubitus ulcer and pressure area,Decubitus ulcer and pressure area,ICD10
+L90,Atrophic disorders of skin,Atrophic disorders of skin,ICD10
+L97,"Ulcer of lower limb, not elsewhere classified","Ulcer of lower limb, not elsewhere classified",ICD10
+L98,"Other disorders of skin and subcutaneous tissue, not elsewhere classified","Other disorders of skin and subcutaneous tissue, not elsewhere classified",ICD10
+M00,Pyogenic arthritis,Pyogenic arthritis,ICD10
+M05,Seropositive rheumatoid arthritis,Seropositive rheumatoid arthritis,ICD10
+M06,Other rheumatoid arthritis,Other rheumatoid arthritis,ICD10
+M07,Psoriatic and enteropathic arthropathies,Psoriatic and enteropathic arthropathies,ICD10
+M08,Juvenile arthritis,Juvenile arthritis,ICD10
+M10,Gout,Gout,ICD10
+M13,Other arthritis,Other arthritis,ICD10
+M15,Polyarthrosis,Polyarthrosis,ICD10
+M16,Coxarthrosis [arthrosis of hip],Coxarthrosis [arthrosis of hip],ICD10
+M17,Gonarthrosis [arthrosis of knee],Gonarthrosis [arthrosis of knee],ICD10
+M19,Other arthrosis,Other arthrosis,ICD10
+M20,Acquired deformities of fingers and toes,Acquired deformities of fingers and toes,ICD10
+M21,Other acquired deformities of limbs,Other acquired deformities of limbs,ICD10
+M22,Disorders of patella,Disorders of patella,ICD10
+M23,Internal derangement of knee,Internal derangement of knee,ICD10
+M24,Other specific joint derangements,Other specific joint derangements,ICD10
+M25,"Other joint disorders, not elsewhere classified","Other joint disorders, not elsewhere classified",ICD10
+M31,Other necrotizing vasculopathies,Other necrotizing vasculopathies,ICD10
+M32,Systemic lupus erythematosus,Systemic lupus erythematosus,ICD10
+M35,Other systemic involvement of connective tissue,Other systemic involvement of connective tissue,ICD10
+M41,Scoliosis,Scoliosis,ICD10
+M43,Other deforming dorsopathies,Other deforming dorsopathies,ICD10
+M45,Ankylosing spondylitis,Ankylosing spondylitis,ICD10
+M46,Other inflammatory spondylopathies,Other inflammatory spondylopathies,ICD10
+M47,Spondylosis,Spondylosis,ICD10
+M48,Other spondylopathies,Other spondylopathies,ICD10
+M50,Cervical disc disorders,Cervical disc disorders,ICD10
+M51,Other intervertebral disc disorders,Other intervertebral disc disorders,ICD10
+M53,"Other dorsopathies, not elsewhere classified","Other dorsopathies, not elsewhere classified",ICD10
+M54,Dorsalgia,Dorsalgia,ICD10
+M62,Other disorders of muscle,Other disorders of muscle,ICD10
+M65,Synovitis and tenosynovitis,Synovitis and tenosynovitis,ICD10
+M67,Other disorders of synovium and tendon,Other disorders of synovium and tendon,ICD10
+M70,"Soft tissue disorders related to use, overuse and pressure","Soft tissue disorders related to use, overuse and pressure",ICD10
+M71,Other bursopathies,Other bursopathies,ICD10
+M72,Fibroblastic disorders,Fibroblastic disorders,ICD10
+M75,Shoulder lesions,Shoulder lesions,ICD10
+M77,Other enthesopathies,Other enthesopathies,ICD10
+M79,"Other soft tissue disorders, not elsewhere classified","Other soft tissue disorders, not elsewhere classified",ICD10
+M80,Osteoporosis with pathological fracture,Osteoporosis with pathological fracture,ICD10
+M81,Osteoporosis without pathological fracture,Osteoporosis without pathological fracture,ICD10
+M84,Disorders of continuity of bone,Disorders of continuity of bone,ICD10
+M86,Osteomyelitis,Osteomyelitis,ICD10
+M87,Osteonecrosis,Osteonecrosis,ICD10
+M89,Other disorders of bone,Other disorders of bone,ICD10
+M96,"Postprocedural musculoskeletal disorders, not elsewhere classified","Postprocedural musculoskeletal disorders, not elsewhere classified",ICD10
+M99,"Biomechanical lesions, not elsewhere classified","Biomechanical lesions, not elsewhere classified",ICD10
+N04,Nephrotic syndrome,Nephrotic syndrome,ICD10
+N08,Glomerular disorders in diseases classified elsewhere,Glomerular disorders in diseases classified elsewhere,ICD10
+N10,Acute tubulo-interstitial nephritis,Acute tubulo-interstitial nephritis,ICD10
+N12,"Tubulo-interstitial nephritis, not specified as acute or chronic","Tubulo-interstitial nephritis, not specified as acute or chronic",ICD10
+N13,Obstructive and reflux uropathy,Obstructive and reflux uropathy,ICD10
+N17,Acute renal failure,Acute renal failure,ICD10
+N18,Chronic kidney disease,Chronic kidney disease,ICD10
+N19,Unspecified kidney failure,Unspecified kidney failure,ICD10
+N20,Calculus of kidney and ureter,Calculus of kidney and ureter,ICD10
+N21,Calculus of lower urinary tract,Calculus of lower urinary tract,ICD10
+N23,Unspecified renal colic,Unspecified renal colic,ICD10
+N28,"Other disorders of kidney and ureter, not elsewhere classified","Other disorders of kidney and ureter, not elsewhere classified",ICD10
+N30,Cystitis,Cystitis,ICD10
+N31,"Neuromuscular dysfunction of bladder, not elsewhere classified","Neuromuscular dysfunction of bladder, not elsewhere classified",ICD10
+N32,Other disorders of bladder,Other disorders of bladder,ICD10
+N35,Urethral stricture,Urethral stricture,ICD10
+N39,Other disorders of urinary system,Other disorders of urinary system,ICD10
+N40,Hyperplasia of prostate,Hyperplasia of prostate,ICD10
+N41,Inflammatory diseases of prostate,Inflammatory diseases of prostate,ICD10
+N43,Hydrocele and spermatocele,Hydrocele and spermatocele,ICD10
+N45,Orchitis and epididymitis,Orchitis and epididymitis,ICD10
+N47,"Redundant prepuce, phimosis and paraphimosis","Redundant prepuce, phimosis and paraphimosis",ICD10
+N48,Other disorders of penis,Other disorders of penis,ICD10
+N49,"Inflammatory disorders of male genital organs, not elsewhere classified","Inflammatory disorders of male genital organs, not elsewhere classified",ICD10
+N50,Other disorders of male genital organs,Other disorders of male genital organs,ICD10
+N62,Hypertrophy of breast,Hypertrophy of breast,ICD10
+N63,Unspecified lump in breast,Unspecified lump in breast,ICD10
+N70,Salpingitis and oophoritis,Salpingitis and oophoritis,ICD10
+N71,"Inflammatory disease of uterus, except cervix","Inflammatory disease of uterus, except cervix",ICD10
+N73,Other female pelvic inflammatory diseases,Other female pelvic inflammatory diseases,ICD10
+N75,Diseases of Bartholin gland,Diseases of Bartholin gland,ICD10
+N76,Other inflammation of vagina and vulva,Other inflammation of vagina and vulva,ICD10
+N80,Endometriosis,Endometriosis,ICD10
+N81,Female genital prolapse,Female genital prolapse,ICD10
+N83,"Noninflammatory disorders of ovary, fallopian tube and broad ligament","Noninflammatory disorders of ovary, fallopian tube and broad ligament",ICD10
+N84,Polyp of female genital tract,Polyp of female genital tract,ICD10
+N85,"Other noninflammatory disorders of uterus, except cervix","Other noninflammatory disorders of uterus, except cervix",ICD10
+N87,Dysplasia of cervix uteri,Dysplasia of cervix uteri,ICD10
+N90,Other noninflammatory disorders of vulva and perineum,Other noninflammatory disorders of vulva and perineum,ICD10
+N92,"Excessive, frequent and irregular menstruation","Excessive, frequent and irregular menstruation",ICD10
+N94,Pain and other conditions associated with female genital organs and menstrual cycle,Pain and other conditions associated with female genital organs and menstrual cycle,ICD10
+N95,Menopausal and other perimenopausal disorders,Menopausal and other perimenopausal disorders,ICD10
+N97,Female infertility,Female infertility,ICD10
+N99,"Postprocedural disorders of genitourinary system, not elsewhere classified","Postprocedural disorders of genitourinary system, not elsewhere classified",ICD10
+O00,Ectopic pregnancy,Ectopic pregnancy,ICD10
+O02,Other abnormal products of conception,Other abnormal products of conception,ICD10
+O03,Spontaneous abortion,Spontaneous abortion,ICD10
+O04,Medical abortion,Medical abortion,ICD10
+O05,Other abortion,Other abortion,ICD10
+O08,Complications following abortion and ectopic and molar pregnancy,Complications following abortion and ectopic and molar pregnancy,ICD10
+O10,"Pre-existing hypertension complicating pregnancy, childbirth and the puerperium","Pre-existing hypertension complicating pregnancy, childbirth and the puerperium",ICD10
+O12,Gestational [pregnancy-induced] oedema and proteinuria without hypertension,Gestational [pregnancy-induced] oedema and proteinuria without hypertension,ICD10
+O13,Gestational [pregnancy-induced] hypertension,Gestational [pregnancy-induced] hypertension,ICD10
+O14,Pre-eclampsia,Pre-eclampsia,ICD10
+O20,Haemorrhage in early pregnancy,Haemorrhage in early pregnancy,ICD10
+O21,Excessive vomiting in pregnancy,Excessive vomiting in pregnancy,ICD10
+O23,Infections of genitourinary tract in pregnancy,Infections of genitourinary tract in pregnancy,ICD10
+O24,Diabetes mellitus in pregnancy,Diabetes mellitus in pregnancy,ICD10
+O26,Maternal care for other conditions predominantly related to pregnancy,Maternal care for other conditions predominantly related to pregnancy,ICD10
+O28,Abnormal findings on antenatal screening of mother,Abnormal findings on antenatal screening of mother,ICD10
+O30,Multiple gestation,Multiple gestation,ICD10
+O32,Maternal care for known or suspected malpresentation of fetus,Maternal care for known or suspected malpresentation of fetus,ICD10
+O33,Maternal care for known or suspected disproportion,Maternal care for known or suspected disproportion,ICD10
+O34,Maternal care for known or suspected abnormality of pelvic organs,Maternal care for known or suspected abnormality of pelvic organs,ICD10
+O35,Maternal care for known or suspected fetal abnormality and damage,Maternal care for known or suspected fetal abnormality and damage,ICD10
+O36,Maternal care for other known or suspected fetal problems,Maternal care for other known or suspected fetal problems,ICD10
+O40,Polyhydramnios,Polyhydramnios,ICD10
+O41,Other disorders of amniotic fluid and membranes,Other disorders of amniotic fluid and membranes,ICD10
+O42,Premature rupture of membranes,Premature rupture of membranes,ICD10
+O44,Placenta praevia,Placenta praevia,ICD10
+O47,False labour,False labour,ICD10
+O48,Prolonged pregnancy,Prolonged pregnancy,ICD10
+O60,Preterm labour and delivery,Preterm labour and delivery,ICD10
+O61,Failed induction of labour,Failed induction of labour,ICD10
+O62,Abnormalities of forces of labour,Abnormalities of forces of labour,ICD10
+O63,Long labour,Long labour,ICD10
+O64,Obstructed labour due to malposition and malpresentation of fetus,Obstructed labour due to malposition and malpresentation of fetus,ICD10
+O65,Obstructed labour due to maternal pelvic abnormality,Obstructed labour due to maternal pelvic abnormality,ICD10
+O66,Other obstructed labour,Other obstructed labour,ICD10
+O68,Labour and delivery complicated by fetal stress [distress],Labour and delivery complicated by fetal stress [distress],ICD10
+O69,Labour and delivery complicated by umbilical cord complications,Labour and delivery complicated by umbilical cord complications,ICD10
+O70,Perineal laceration during delivery,Perineal laceration during delivery,ICD10
+O71,Other obstetric trauma,Other obstetric trauma,ICD10
+O72,Postpartum haemorrhage,Postpartum haemorrhage,ICD10
+O73,"Retained placenta and membranes, without haemorrhage","Retained placenta and membranes, without haemorrhage",ICD10
+O75,"Other complications of labour and delivery, not elsewhere classified","Other complications of labour and delivery, not elsewhere classified",ICD10
+O80,Single spontaneous delivery,Single spontaneous delivery,ICD10
+O81,Single delivery by forceps and vacuum extractor,Single delivery by forceps and vacuum extractor,ICD10
+O82,Single delivery by caesarean section,Single delivery by caesarean section,ICD10
+O84,Multiple delivery,Multiple delivery,ICD10
+O86,Other puerperal infections,Other puerperal infections,ICD10
+O90,"Complications of the puerperium, not elsewhere classified","Complications of the puerperium, not elsewhere classified",ICD10
+O92,Other disorders of breast and lactation associated with childbirth,Other disorders of breast and lactation associated with childbirth,ICD10
+O99,"Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium","Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",ICD10
+Q18,Other congenital malformations of face and neck,Other congenital malformations of face and neck,ICD10
+Q21,Congenital malformations of cardiac septa,Congenital malformations of cardiac septa,ICD10
+Q28,Other congenital malformations of circulatory system,Other congenital malformations of circulatory system,ICD10
+Q43,Other congenital malformations of intestine,Other congenital malformations of intestine,ICD10
+Q54,Hypospadias,Hypospadias,ICD10
+Q61,Cystic kidney disease,Cystic kidney disease,ICD10
+Q62,Congenital obstructive defects of renal pelvis and congenital malformations of ureter,Congenital obstructive defects of renal pelvis and congenital malformations of ureter,ICD10
+Q85,"Phakomatoses, not elsewhere classified","Phakomatoses, not elsewhere classified",ICD10
+R00,Abnormalities of heart beat,Abnormalities of heart beat,ICD10
+R04,Haemorrhage from respiratory passages,Haemorrhage from respiratory passages,ICD10
+R05,Cough,Cough,ICD10
+R06,Abnormalities of breathing,Abnormalities of breathing,ICD10
+R07,Pain in throat and chest,Pain in throat and chest,ICD10
+R09,Other symptoms and signs involving the circulatory and respiratory systems,Other symptoms and signs involving the circulatory and respiratory systems,ICD10
+R10,Abdominal and pelvic pain,Abdominal and pelvic pain,ICD10
+R11,Nausea and vomiting,Nausea and vomiting,ICD10
+R13,Dysphagia,Dysphagia,ICD10
+R15,Faecal incontinence,Faecal incontinence,ICD10
+R18,Ascites,Ascites,ICD10
+R19,Other symptoms and signs involving the digestive system and abdomen,Other symptoms and signs involving the digestive system and abdomen,ICD10
+R20,Disturbances of skin sensation,Disturbances of skin sensation,ICD10
+R25,Abnormal involuntary movements,Abnormal involuntary movements,ICD10
+R26,Abnormalities of gait and mobility,Abnormalities of gait and mobility,ICD10
+R29,Other symptoms and signs involving the nervous and musculoskeletal systems,Other symptoms and signs involving the nervous and musculoskeletal systems,ICD10
+R31,Unspecified haematuria,Unspecified haematuria,ICD10
+R32,Unspecified urinary incontinence,Unspecified urinary incontinence,ICD10
+R33,Retention of urine,Retention of urine,ICD10
+R39,Other symptoms and signs involving the urinary system,Other symptoms and signs involving the urinary system,ICD10
+R40,"Somnolence, stupor and coma","Somnolence, stupor and coma",ICD10
+R41,Other symptoms and signs involving cognitive functions and awareness,Other symptoms and signs involving cognitive functions and awareness,ICD10
+R42,Dizziness and giddiness,Dizziness and giddiness,ICD10
+R45,Symptoms and signs involving emotional state,Symptoms and signs involving emotional state,ICD10
+R50,Fever of other and unknown origin,Fever of other and unknown origin,ICD10
+R51,Headache,Headache,ICD10
+R52,"Pain, not elsewhere classified","Pain, not elsewhere classified",ICD10
+R53,Malaise and fatigue,Malaise and fatigue,ICD10
+R55,Syncope and collapse,Syncope and collapse,ICD10
+R56,"Convulsions, not elsewhere classified","Convulsions, not elsewhere classified",ICD10
+R57,"Shock, not elsewhere classified","Shock, not elsewhere classified",ICD10
+R59,Enlarged lymph nodes,Enlarged lymph nodes,ICD10
+R60,"Oedema, not elsewhere classified","Oedema, not elsewhere classified",ICD10
+R63,Symptoms and signs concerning food and fluid intake,Symptoms and signs concerning food and fluid intake,ICD10
+R65,Systemic Inflammatory Response Syndrome [SIRS],Systemic Inflammatory Response Syndrome [SIRS],ICD10
+R73,Elevated blood glucose level,Elevated blood glucose level,ICD10
+R91,Abnormal findings on diagnostic imaging of lung,Abnormal findings on diagnostic imaging of lung,ICD10
+R93,Abnormal findings on diagnostic imaging of other body structures,Abnormal findings on diagnostic imaging of other body structures,ICD10
+S00,Superficial injury of head,Superficial injury of head,ICD10
+S01,Open wound of head,Open wound of head,ICD10
+S02,Fracture of skull and facial bones,Fracture of skull and facial bones,ICD10
+S06,Intracranial injury,Intracranial injury,ICD10
+S09,Other and unspecified injuries of head,Other and unspecified injuries of head,ICD10
+S12,Fracture of neck,Fracture of neck,ICD10
+S13,"Dislocation, sprain and strain of joints and ligaments at neck level","Dislocation, sprain and strain of joints and ligaments at neck level",ICD10
+S20,Superficial injury of thorax,Superficial injury of thorax,ICD10
+S22,"Fracture of rib(s), sternum and thoracic spine","Fracture of rib(s), sternum and thoracic spine",ICD10
+S27,Injury of other and unspecified intrathoracic organs,Injury of other and unspecified intrathoracic organs,ICD10
+S30,"Superficial injury of abdomen, lower back and pelvis","Superficial injury of abdomen, lower back and pelvis",ICD10
+S32,Fracture of lumbar spine and pelvis,Fracture of lumbar spine and pelvis,ICD10
+S36,Injury of intra-abdominal organs,Injury of intra-abdominal organs,ICD10
+S40,Superficial injury of shoulder and upper arm,Superficial injury of shoulder and upper arm,ICD10
+S42,Fracture of shoulder and upper arm,Fracture of shoulder and upper arm,ICD10
+S43,"Dislocation, sprain and strain of joints and ligaments of shoulder girdle","Dislocation, sprain and strain of joints and ligaments of shoulder girdle",ICD10
+S46,Injury of muscle and tendon at shoulder and upper arm level,Injury of muscle and tendon at shoulder and upper arm level,ICD10
+S52,Fracture of forearm,Fracture of forearm,ICD10
+S61,Open wound of wrist and hand,Open wound of wrist and hand,ICD10
+S62,Fracture at wrist and hand level,Fracture at wrist and hand level,ICD10
+S63,"Dislocation, sprain and strain of joints and ligaments at wrist and hand level","Dislocation, sprain and strain of joints and ligaments at wrist and hand level",ICD10
+S64,Injury of nerves at wrist and hand level,Injury of nerves at wrist and hand level,ICD10
+S66,Injury of muscle and tendon at wrist and hand level,Injury of muscle and tendon at wrist and hand level,ICD10
+S70,Superficial injury of hip and thigh,Superficial injury of hip and thigh,ICD10
+S72,Fracture of femur,Fracture of femur,ICD10
+S73,"Dislocation, sprain and strain of joint and ligaments of hip","Dislocation, sprain and strain of joint and ligaments of hip",ICD10
+S76,Injury of muscle and tendon at hip and thigh level,Injury of muscle and tendon at hip and thigh level,ICD10
+S80,Superficial injury of lower leg,Superficial injury of lower leg,ICD10
+S81,Open wound of lower leg,Open wound of lower leg,ICD10
+S82,"Fracture of lower leg, including ankle","Fracture of lower leg, including ankle",ICD10
+S83,"Dislocation, sprain and strain of joints and ligaments of knee","Dislocation, sprain and strain of joints and ligaments of knee",ICD10
+S86,Injury of muscle and tendon at lower leg level,Injury of muscle and tendon at lower leg level,ICD10
+S91,Open wound of ankle and foot,Open wound of ankle and foot,ICD10
+S92,"Fracture of foot, except ankle","Fracture of foot, except ankle",ICD10
+S93,"Dislocation, sprain and strain of joints and ligaments at ankle and foot level","Dislocation, sprain and strain of joints and ligaments at ankle and foot level",ICD10
+T07,Unspecified multiple injuries,Unspecified multiple injuries,ICD10
+T14,Injury of unspecified body region,Injury of unspecified body region,ICD10
+T18,Foreign body in alimentary tract,Foreign body in alimentary tract,ICD10
+T36,Poisoning by systemic antibiotics,Poisoning by systemic antibiotics,ICD10
+T39,"Poisoning by nonopioid analgesics, antipyretics and antirheumatics","Poisoning by nonopioid analgesics, antipyretics and antirheumatics",ICD10
+T40,Poisoning by narcotics and psychodysleptics [hallucinogens],Poisoning by narcotics and psychodysleptics [hallucinogens],ICD10
+T42,"Poisoning by antiepileptic, sedative-hypnotic and antiparkinsonism drugs","Poisoning by antiepileptic, sedative-hypnotic and antiparkinsonism drugs",ICD10
+T43,"Poisoning by psychotropic drugs, not elsewhere classified","Poisoning by psychotropic drugs, not elsewhere classified",ICD10
+T50,"Poisoning by diuretics and other and unspecified drugs, medicaments and biological substances","Poisoning by diuretics and other and unspecified drugs, medicaments and biological substances",ICD10
+T59,"Toxic effect of other gases, fumes and vapours","Toxic effect of other gases, fumes and vapours",ICD10
+T63,Toxic effect of contact with venomous animals,Toxic effect of contact with venomous animals,ICD10
+T65,Toxic effect of other and unspecified substances,Toxic effect of other and unspecified substances,ICD10
+T78,"Adverse effects, not elsewhere classified","Adverse effects, not elsewhere classified",ICD10
+T79,"Certain early complications of trauma, not elsewhere classified","Certain early complications of trauma, not elsewhere classified",ICD10
+T81,"Complications of procedures, not elsewhere classified","Complications of procedures, not elsewhere classified",ICD10
+T82,"Complications of cardiac and vascular prosthetic devices, implants and grafts","Complications of cardiac and vascular prosthetic devices, implants and grafts",ICD10
+T83,"Complications of genitourinary prosthetic devices, implants and grafts","Complications of genitourinary prosthetic devices, implants and grafts",ICD10
+T84,"Complications of internal orthopaedic prosthetic devices, implants and grafts","Complications of internal orthopaedic prosthetic devices, implants and grafts",ICD10
+T85,"Complications of other internal prosthetic devices, implants and grafts","Complications of other internal prosthetic devices, implants and grafts",ICD10
+T86,Failure and rejection of transplanted organs and tissues,Failure and rejection of transplanted organs and tissues,ICD10
+T88,"Other complications of surgical and medical care, not elsewhere classified","Other complications of surgical and medical care, not elsewhere classified",ICD10
+T92,Sequelae of injuries of upper limb,Sequelae of injuries of upper limb,ICD10
+T93,Sequelae of injuries of lower limb,Sequelae of injuries of lower limb,ICD10
+W00,Fall on same level involving ice and snow,Fall on same level involving ice and snow,ICD10
+W01,"Fall on same level from slipping, tripping and stumbling","Fall on same level from slipping, tripping and stumbling",ICD10
+W10,Fall on and from stairs and steps,Fall on and from stairs and steps,ICD10
+W11,Fall on and from ladder,Fall on and from ladder,ICD10
+W17,Other fall from one level to another,Other fall from one level to another,ICD10
+W19,Unspecified fall,Unspecified fall,ICD10
+W22,Striking against or struck by other object(s),Striking against or struck by other object(s),ICD10
+W31,Contact with other and unspecified machinery,Contact with other and unspecified machinery,ICD10
+X44,"Accidental poisoning by and exposure to other and unspecified drugs, medicaments and biological substances","Accidental poisoning by and exposure to other and unspecified drugs, medicaments and biological substances",ICD10
+X58,Exposure to other specified factors,Exposure to other specified factors,ICD10
+X59,Exposure to unspecified factor,Exposure to unspecified factor,ICD10
+X69,Intentional self-poisoning by and exposure to other and unspecified chemicals and noxious substances,Intentional self-poisoning by and exposure to other and unspecified chemicals and noxious substances,ICD10
+Y04,Assault by bodily force,Assault by bodily force,ICD10
+Y83,"Surgical operation and other surgical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure","Surgical operation and other surgical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",ICD10
+Y84,"Other medical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure","Other medical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",ICD10
+Y88,Sequelae with surgical and medical care as external cause,Sequelae with surgical and medical care as external cause,ICD10
+Y90,Evidence of alcohol involvement determined by blood alcohol level,Evidence of alcohol involvement determined by blood alcohol level,ICD10
+A01A,STOMATOLOGICAL PREPARATIONS,NA,ATC
+A02A,ANTACIDS,NA,ATC
+A02B,DRUGS FOR PEPTIC ULCER AND GASTRO-OESOPHAGEAL REFLUX DISEASE (GORD),NA,ATC
+A03A,DRUGS FOR FUNCTIONAL GASTROINTESTINAL DISORDERS,NA,ATC
+A03B,"BELLADONNA AND DERIVATIVES, PLAIN",NA,ATC
+A03E,ANTISPASMODICS AND ANTICHOLINERGICS IN COMBINATION WITH OTHER DRUGS,NA,ATC
+A03F,PROPULSIVES,NA,ATC
+A04A,ANTIEMETICS AND ANTINAUSEANTS,NA,ATC
+A05A,BILE THERAPY,NA,ATC
+A05B,"LIVER THERAPY, LIPOTROPICS",NA,ATC
+A06A,DRUGS FOR CONSTIPATION,NA,ATC
+A07A,INTESTINAL ANTIINFECTIVES,NA,ATC
+A07B,INTESTINAL ADSORBENTS,NA,ATC
+A07D,ANTIPROPULSIVES,NA,ATC
+A07E,INTESTINAL ANTIINFLAMMATORY AGENTS,NA,ATC
+A07X,OTHER ANTIDIARRHEALS,NA,ATC
+A08A,"ANTIOBESITY PREPARATIONS, EXCL. DIET PRODUCTS",NA,ATC
+A09A,"DIGESTIVES, INCL. ENZYMES",NA,ATC
+A10A,INSULINS AND ANALOGUES,NA,ATC
+A10B,"BLOOD GLUCOSE LOWERING DRUGS, EXCL. INSULINS",NA,ATC
+A11C,"VITAMIN A AND D, INCL. COMBINATIONS OF THE TWO",NA,ATC
+A11E,"VITAMIN B-COMPLEX, INCL. COMBINATIONS",NA,ATC
+A11G,"ASCORBIC ACID (VITAMIN C), INCL. COMBINATIONS",NA,ATC
+A11H,OTHER PLAIN VITAMIN PREPARATIONS,NA,ATC
+A12A,CALCIUM,NA,ATC
+A12B,POTASSIUM,NA,ATC
+A12C,OTHER MINERAL SUPPLEMENTS,NA,ATC
+A16A,OTHER ALIMENTARY TRACT AND METABOLISM PRODUCTS,NA,ATC
+B01A,ANTITHROMBOTIC AGENTS,NA,ATC
+B02A,ANTIFIBRINOLYTICS,NA,ATC
+B03A,IRON PREPARATIONS,NA,ATC
+B03B,VITAMIN B12 AND FOLIC ACID,NA,ATC
+B03X,OTHER ANTIANEMIC PREPARATIONS,NA,ATC
+B05B,I.V. SOLUTIONS,NA,ATC
+B05X,I.V. SOLUTION ADDITIVES,NA,ATC
+C01A,CARDIAC GLYCOSIDES,NA,ATC
+C01B,"ANTIARRHYTHMICS, CLASS I AND III",NA,ATC
+C01C,CARDIAC STIMULANTS EXCL. CARDIAC GLYCOSIDES,NA,ATC
+C01D,VASODILATORS USED IN CARDIAC DISEASES,NA,ATC
+C01E,OTHER CARDIAC PREPARATIONS,NA,ATC
+C02A,"ANTIADRENERGIC AGENTS, CENTRALLY ACTING",NA,ATC
+C02C,"ANTIADRENERGIC AGENTS, PERIPHERALLY ACTING",NA,ATC
+C03A,"LOW-CEILING DIURETICS, THIAZIDES",NA,ATC
+C03B,"LOW-CEILING DIURETICS, EXCL. THIAZIDES",NA,ATC
+C03C,HIGH-CEILING DIURETICS,NA,ATC
+C03D,POTASSIUM-SPARING AGENTS,NA,ATC
+C03E,DIURETICS AND POTASSIUM-SPARING AGENTS IN COMBINATION,NA,ATC
+C04A,PERIPHERAL VASODILATORS,NA,ATC
+C05A,AGENTS FOR TREATMENT OF HEMORRHOIDS AND ANAL FISSURES FOR TOPICAL USE,NA,ATC
+C05B,ANTIVARICOSE THERAPY,NA,ATC
+C07A,BETA BLOCKING AGENTS,NA,ATC
+C07B,BETA BLOCKING AGENTS AND THIAZIDES,NA,ATC
+C07C,BETA BLOCKING AGENTS AND OTHER DIURETICS,NA,ATC
+C07F,"BETA BLOCKING AGENTS, OTHER COMBINATIONS",NA,ATC
+C08C,SELECTIVE CALCIUM CHANNEL BLOCKERS WITH MAINLY VASCULAR EFFECTS,NA,ATC
+C08D,SELECTIVE CALCIUM CHANNEL BLOCKERS WITH DIRECT CARDIAC EFFECTS,NA,ATC
+C09A,"ACE INHIBITORS, PLAIN",NA,ATC
+C09B,"ACE INHIBITORS, COMBINATIONS",NA,ATC
+C09C,"ANGIOTENSIN II RECEPTOR BLOCKERS (ARBs), PLAIN",NA,ATC
+C09D,"ANGIOTENSIN II RECEPTOR BLOCKERS (ARBs), COMBINATIONS",NA,ATC
+C09X,OTHER AGENTS ACTING ON THE RENIN-ANGIOTENSIN SYSTEM,NA,ATC
+C10A,"LIPID MODIFYING AGENTS, PLAIN",NA,ATC
+C10B,"LIPID MODIFYING AGENTS, COMBINATIONS",NA,ATC
+D01A,ANTIFUNGALS FOR TOPICAL USE,NA,ATC
+D01B,ANTIFUNGALS FOR SYSTEMIC USE,NA,ATC
+D02A,EMOLLIENTS AND PROTECTIVES,NA,ATC
+D05A,ANTIPSORIATICS FOR TOPICAL USE,NA,ATC
+D05B,ANTIPSORIATICS FOR SYSTEMIC USE,NA,ATC
+D06A,ANTIBIOTICS FOR TOPICAL USE,NA,ATC
+D06B,CHEMOTHERAPEUTICS FOR TOPICAL USE,NA,ATC
+D07A,"CORTICOSTEROIDS, PLAIN",NA,ATC
+D07B,"CORTICOSTEROIDS, COMBINATIONS WITH ANTISEPTICS",NA,ATC
+D07C,"CORTICOSTEROIDS, COMBINATIONS WITH ANTIBIOTICS",NA,ATC
+D07X,"CORTICOSTEROIDS, OTHER COMBINATIONS",NA,ATC
+D08A,ANTISEPTICS AND DISINFECTANTS,NA,ATC
+D10A,ANTI-ACNE PREPARATIONS FOR TOPICAL USE,NA,ATC
+D10B,ANTI-ACNE PREPARATIONS FOR SYSTEMIC USE,NA,ATC
+D11A,OTHER DERMATOLOGICAL PREPARATIONS,NA,ATC
+G01A,"ANTIINFECTIVES AND ANTISEPTICS, EXCL. COMBINATIONS WITH CORTICOSTEROIDS",NA,ATC
+G02B,CONTRACEPTIVES FOR TOPICAL USE,NA,ATC
+G02C,OTHER GYNECOLOGICALS,NA,ATC
+G03A,HORMONAL CONTRACEPTIVES FOR SYSTEMIC USE,NA,ATC
+G03B,ANDROGENS,NA,ATC
+G03C,ESTROGENS,NA,ATC
+G03D,PROGESTOGENS,NA,ATC
+G03F,PROGESTOGENS AND ESTROGENS IN COMBINATION,NA,ATC
+G03G,GONADOTROPINS AND OTHER OVULATION STIMULANTS,NA,ATC
+G03H,ANTIANDROGENS,NA,ATC
+G03X,OTHER SEX HORMONES AND MODULATORS OF THE GENITAL SYSTEM,NA,ATC
+G04B,UROLOGICALS,NA,ATC
+G04C,DRUGS USED IN BENIGN PROSTATIC HYPERTROPHY,NA,ATC
+H01B,POSTERIOR PITUITARY LOBE HORMONES,NA,ATC
+H01C,HYPOTHALAMIC HORMONES,NA,ATC
+H02A,"CORTICOSTEROIDS FOR SYSTEMIC USE, PLAIN",NA,ATC
+H03A,THYROID PREPARATIONS,NA,ATC
+H03B,ANTITHYROID PREPARATIONS,NA,ATC
+H05A,PARATHYROID HORMONES AND ANALOGUES,NA,ATC
+H05B,ANTI-PARATHYROID AGENTS,NA,ATC
+J01A,TETRACYCLINES,NA,ATC
+J01C,"BETA-LACTAM ANTIBACTERIALS, PENICILLINS",NA,ATC
+J01D,OTHER BETA-LACTAM ANTIBACTERIALS,NA,ATC
+J01E,SULFONAMIDES AND TRIMETHOPRIM,NA,ATC
+J01F,"MACROLIDES, LINCOSAMIDES AND STREPTOGRAMINS",NA,ATC
+J01G,AMINOGLYCOSIDE ANTIBACTERIALS,NA,ATC
+J01M,QUINOLONE ANTIBACTERIALS,NA,ATC
+J01R,COMBINATIONS OF ANTIBACTERIALS,NA,ATC
+J01X,OTHER ANTIBACTERIALS,NA,ATC
+J02A,ANTIMYCOTICS FOR SYSTEMIC USE,NA,ATC
+J05A,DIRECT ACTING ANTIVIRALS,NA,ATC
+J07A,BACTERIAL VACCINES,NA,ATC
+J07B,VIRAL VACCINES,NA,ATC
+J07C,"BACTERIAL AND VIRAL VACCINES, COMBINED",NA,ATC
+L01B,ANTIMETABOLITES,NA,ATC
+L01X,OTHER ANTINEOPLASTIC AGENTS,NA,ATC
+L02A,HORMONES AND RELATED AGENTS,NA,ATC
+L02B,HORMONE ANTAGONISTS AND RELATED AGENTS,NA,ATC
+L03A,IMMUNOSTIMULANTS,NA,ATC
+L04A,IMMUNOSUPPRESSANTS,NA,ATC
+M01A,"ANTIINFLAMMATORY AND ANTIRHEUMATIC PRODUCTS, NON-STEROIDS",NA,ATC
+M01C,SPECIFIC ANTIRHEUMATIC AGENTS,NA,ATC
+M02A,TOPICAL PRODUCTS FOR JOINT AND MUSCULAR PAIN,NA,ATC
+M03B,"MUSCLE RELAXANTS, CENTRALLY ACTING AGENTS",NA,ATC
+M04A,ANTIGOUT PREPARATIONS,NA,ATC
+M05B,DRUGS AFFECTING BONE STRUCTURE AND MINERALIZATION,NA,ATC
+M09A,OTHER DRUGS FOR DISORDERS OF THE MUSCULO-SKELETAL SYSTEM,NA,ATC
+N01B,"ANESTHETICS, LOCAL",NA,ATC
+N02A,OPIOIDS,NA,ATC
+N02B,OTHER ANALGESICS AND ANTIPYRETICS,NA,ATC
+N02C,ANTIMIGRAINE PREPARATIONS,NA,ATC
+N03A,ANTIEPILEPTICS,NA,ATC
+N04A,ANTICHOLINERGIC AGENTS,NA,ATC
+N04B,DOPAMINERGIC AGENTS,NA,ATC
+N05A,ANTIPSYCHOTICS,NA,ATC
+N05B,ANXIOLYTICS,NA,ATC
+N05C,HYPNOTICS AND SEDATIVES,NA,ATC
+N06A,ANTIDEPRESSANTS,NA,ATC
+N06B,"PSYCHOSTIMULANTS, AGENTS USED FOR ADHD AND NOOTROPICS",NA,ATC
+N06C,PSYCHOLEPTICS AND PSYCHOANALEPTICS IN COMBINATION,NA,ATC
+N06D,ANTI-DEMENTIA DRUGS,NA,ATC
+N07B,DRUGS USED IN ADDICTIVE DISORDERS,NA,ATC
+N07C,ANTIVERTIGO PREPARATIONS,NA,ATC
+P01A,AGENTS AGAINST AMOEBIASIS AND OTHER PROTOZOAL DISEASES,NA,ATC
+P01B,ANTIMALARIALS,NA,ATC
+P02C,ANTINEMATODAL AGENTS,NA,ATC
+R01A,DECONGESTANTS AND OTHER NASAL PREPARATIONS FOR TOPICAL USE,NA,ATC
+R01B,NASAL DECONGESTANTS FOR SYSTEMIC USE,NA,ATC
+R02A,THROAT PREPARATIONS,NA,ATC
+R03A,"ADRENERGICS, INHALANTS",NA,ATC
+R03B,"OTHER DRUGS FOR OBSTRUCTIVE AIRWAY DISEASES, INHALANTS",NA,ATC
+R03C,ADRENERGICS FOR SYSTEMIC USE,NA,ATC
+R03D,OTHER SYSTEMIC DRUGS FOR OBSTRUCTIVE AIRWAY DISEASES,NA,ATC
+R05C,"EXPECTORANTS, EXCL. COMBINATIONS WITH COUGH SUPPRESSANTS",NA,ATC
+R05D,"COUGH SUPPRESSANTS, EXCL. COMBINATIONS WITH EXPECTORANTS",NA,ATC
+R05F,"COUGH SUPPRESSANTS AND EXPECTORANTS, COMBINATIONS",NA,ATC
+R06A,ANTIHISTAMINES FOR SYSTEMIC USE,NA,ATC
+S01A,ANTIINFECTIVES,NA,ATC
+S01B,ANTIINFLAMMATORY AGENTS,NA,ATC
+S01C,ANTIINFLAMMATORY AGENTS AND ANTIINFECTIVES IN COMBINATION,NA,ATC
+S01E,ANTIGLAUCOMA PREPARATIONS AND MIOTICS,NA,ATC
+S01F,MYDRIATICS AND CYCLOPLEGICS,NA,ATC
+S01G,DECONGESTANTS AND ANTIALLERGICS,NA,ATC
+S01K,SURGICAL AIDS,NA,ATC
+S01L,OCULAR VASCULAR DISORDER AGENTS,NA,ATC
+S01X,OTHER OPHTHALMOLOGICALS,NA,ATC
+S02A,ANTIINFECTIVES,NA,ATC
+S02B,CORTICOSTEROIDS,NA,ATC
+S02C,CORTICOSTEROIDS AND ANTIINFECTIVES IN COMBINATION,NA,ATC
+S02D,OTHER OTOLOGICALS,NA,ATC
+S03C,CORTICOSTEROIDS AND ANTIINFECTIVES IN COMBINATION,NA,ATC
+V01A,ALLERGENS,NA,ATC
+V03A,ALL OTHER THERAPEUTIC PRODUCTS,NA,ATC
+V04C,OTHER DIAGNOSTIC AGENTS,NA,ATC
+V08A,"X-RAY CONTRAST MEDIA, IODINATED",NA,ATC
+V08B,"X-RAY CONTRAST MEDIA, NON-IODINATED",NA,ATC
+V08C,MAGNETIC RESONANCE IMAGING CONTRAST MEDIA,NA,ATC
+total_meds,Total number of medications,NA,feat
+age,Age,NA,feat
+total_diagnoses,Total number of diagnoses,NA,feat
+sex,Sex,NA,feat

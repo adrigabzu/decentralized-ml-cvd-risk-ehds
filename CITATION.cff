@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or the models, please cite them as below."
+type: software
+title: "Decentralised development and evaluation of machine learning models for estimating cardiovascular risk in 23 million individuals using nationwide health registers from four European countries: code and models"
+version: 1.0.0
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/adrigabzu/decentralized-ml-cvd-risk-ehds"
+abstract: >-
+  Analysis code and final LightGBM models for estimating the 5-year risk of
+  incident cardiovascular disease from nationwide health registers in Denmark,
+  Finland, France and Norway, developed as a pilot use case for the European
+  Health Data Space (EHDS2 pilot). Individual-level data stayed within each
+  country's secure processing environment; only models and aggregated,
+  disclosure-checked results were shared.
+keywords:
+  - cardiovascular disease
+  - risk prediction
+  - machine learning
+  - federated analysis
+  - European Health Data Space
+  - health registers
+authors:
+  - family-names: Zucco
+    given-names: Adrian Gabriel
+    affiliation: "University of Copenhagen, Denmark"
+    orcid: "https://orcid.org/0000-0002-9827-1559"
+  - family-names: Forster
+    given-names: Rachel Bedenis
+    affiliation: "Norwegian Institute of Public Health, Norway"
+    orcid: "https://orcid.org/0000-0002-7952-3570"
+  - family-names: Rawat
+    given-names: Arti
+    affiliation: "University of Bordeaux, France"
+    orcid: "https://orcid.org/0000-0001-6597-5720"
+  - family-names: Vuorinen
+    given-names: Anna-Leena
+    affiliation: "Tampere University, Finland"
+    orcid: "https://orcid.org/0000-0002-5658-1305"

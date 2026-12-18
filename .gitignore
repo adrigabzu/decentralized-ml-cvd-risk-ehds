@@ -1,0 +1,16 @@
+# R
+.Rproj.user
+*.Rproj
+.Rhistory
+.RData
+
+# Individual-level and intermediate data, never committed
+data/processed/
+outputs/
+*.parquet
+*.rds
+
+predict_on_new_data/predictions.csv
+tmp/
+Rplots.pdf
+__pycache__/
